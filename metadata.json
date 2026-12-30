@@ -1,0 +1,6 @@
+{
+  "name": "Triplonia — Travel, Education & Global Careers",
+  "description": "Triplonia is a Nigerian travel and tours company offering visa assistance, international university admissions, overseas employment support, and curated tours and vacations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
